@@ -1,0 +1,5 @@
+RuleCollectionGroupName,RuleCollectionName,RuleType,RuleCollectionPriority,RuleCollectionGroupPriority,RuleName,Protocol,SourceAddress,DestinationAddress,DestinationPort,Action,SourceType,Priority,SourceIPGroup,DestinationType,DestinationSvcTags,DestinationIPGroup,targetFqdns,TranslatedAddress,TranslatedFqdn,TranslatedPort,Justification
+rcg-mission-owner-001,Example-ApplicationRule-Allow-HTTPS,ApplicationRule,100,500,AllowVendorPortal,Https,10.0.0.0/24,,443,Allow,IPAddress,1002,,FQDN,,,portal.contoso.com,,,,Allow access to vendor portal
+rcg-mission-owner-001,Example-NetworkRule-Allow-Web,NetworkRule,200,500,AllowWeb,Any,10.0.0.0/24,10.20.30.40,"80,443",Allow,IPAddress,1001,,IPAddress,,,,,,,Allow outbound web traffic
+rcg-mission-owner-001,Example-NetworkRule-Deny-UDP,NetworkRule,300,500,BlockUDP,UDP,10.0.0.0/24,20.30.40.50,53,Deny,IPAddress,1003,,IPAddress,,,,,,,Block selected UDP flow
+rcg-mission-owner-001,Example-DNATRule-Inbound-TCP,NatRule,400,500,InboundHttps,TCP,*,40.65.80.150,443,DNAT,IPAddress,1004,,IPAddress,,,,10.1.2.4,,443,Publish internal HTTPS service
